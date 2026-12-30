@@ -1,0 +1,8 @@
+{
+  "type": "filament",
+  "name": "PrintFlow Generic PLA",
+  "from": "User",
+  "filament_type": ["PLA"],
+  "nozzle_temperature": ["215"],
+  "hot_plate_temp": ["58"]
+}

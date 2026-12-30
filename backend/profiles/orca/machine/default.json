@@ -1,0 +1,7 @@
+{
+  "type": "machine",
+  "name": "PrintFlow Default FDM Machine",
+  "from": "User",
+  "nozzle_diameter": ["0.4"],
+  "gcode_flavor": "marlin2"
+}

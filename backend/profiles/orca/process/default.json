@@ -1,0 +1,9 @@
+{
+  "type": "process",
+  "name": "PrintFlow Standard 0.20mm",
+  "from": "User",
+  "layer_height": "0.20",
+  "wall_loops": "3",
+  "sparse_infill_pattern": "gyroid",
+  "sparse_infill_density": "20%"
+}
